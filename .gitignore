@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.vscode/
+.idea/
+.claude/
+*.swp
+*~
+*.bak
+
+# Logs
+*.log
+
+# Local design exploration (kept on disk for personal reference, not for the repo)
+samples/
+
+# Local Chrome profile / temp screenshot artifacts
+mobile-zh-*.png
+test-*.png
+
+# Replaceable assets that shouldn't be checked in until real
+# (uncomment when you have the real files and want to commit them)
+# wechat-qr.png
+# logo.svg
+# favicon.svg
+# og.png
